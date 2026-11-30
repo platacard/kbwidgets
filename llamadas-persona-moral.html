@@ -613,8 +613,8 @@ var CURSO = {
           titulo: 'Qué cambia para ti: tres cosas',
           bloques: [
             { t:'pasos', items:[
-              { titulo:'La cuenta es de la empresa', texto:'Se abre a nombre de la empresa, no de una persona. El dueño de la empresa no es el dueño de la cuenta.' },
-              { titulo:'Por la empresa actúa su representante legal', texto:'Es la persona a la que los documentos de la empresa le dan el derecho de firmar por ella. Casi siempre es el dueño o el director, pero no siempre. Solo él puede abrir la cuenta.' },
+              { titulo:'La cuenta es de la empresa', texto:'Se abre a nombre de la empresa, no de una persona: la cuenta pertenece a la empresa, no a quien la abre.' },
+              { titulo:'Por la empresa actúa su representante legal', texto:'Es la persona a la que los documentos de la empresa le dan la facultad de firmar por ella. Casi siempre es el dueño o el director, pero no siempre. Solo él puede abrir la cuenta.' },
               { titulo:'El banco revisa a la empresa por sus documentos', texto:'El banco está obligado por ley a confirmar que la empresa existe, quién firma por ella y a quién pertenece. De ahí el paquete de documentos y una revisión de hasta 3 días, en lugar de una cuenta abierta en 5 minutos.' }
             ] }
           ],
@@ -623,11 +623,11 @@ var CURSO = {
             texto:'En la llamada te contesta un socio de la empresa. ¿Puede abrir él la cuenta?',
             opciones:[
               {id:'a', texto:'Sí, cualquier socio puede abrirla'},
-              {id:'b', texto:'Solo el representante legal de la empresa'},
+              {id:'b', texto:'Solo quien tiene facultades para firmar por la empresa: el representante legal, por acta o por poder notarial'},
               {id:'c', texto:'Sí, si es también el dueño del negocio'}
             ],
             correcta:'b',
-            explicacion:'Por la empresa actúa su representante legal, la persona con derecho a firmar por ella. Casi siempre es el dueño o el director, pero hay que preguntarlo, no suponerlo.'
+            explicacion:'Por la empresa actúa su representante legal, la persona con facultades para firmar por ella. Casi siempre es el dueño o el director, pero hay que preguntarlo, no suponerlo.'
           }
         },
         {
@@ -671,7 +671,7 @@ var CURSO = {
               ['«Los empleados compran gasolina y material, no alcanzo a revisar los tickets»','Sin control sobre los gastos del equipo','Tarjetas corporativas, cada una con su límite'],
               ['«Mi contador necesita acceso, pero no quiero que pueda transferir»','Dar acceso es un riesgo','El rol de contador: ve y prepara pagos, y el dueño los aprueba'],
               ['«El dinero está en la cuenta sin hacer nada»','El saldo no rinde','Ahorro Empresa: Flexible hasta 15 % anual con la promoción; Fijo hasta 9 % anual'],
-              ['«Pago mensualidad y no uso nada»','Paga de más','Tres planes según el volumen; Empieza sin mensualidad con 30,000 de saldo']
+              ['«Pago mensualidad y no uso nada»','Paga de más','Tres planes según el volumen; Empieza sin mensualidad si el saldo al cierre de cada día es de 30,000 o más']
             ] }
           ]
         },
@@ -713,7 +713,7 @@ var CURSO = {
                 { paso:'Paso 6', titulo:'Cuenta abierta', icono:'circulo-check' }
               ] },
             { t:'pasos', items:[
-              { titulo:'Averiguas quién está del otro lado', texto:'Una empresa o una persona con negocio, y si quien te contesta tiene derecho a abrir la cuenta a nombre de la empresa.' },
+              { titulo:'Averiguas quién está del otro lado', texto:'Una empresa o una persona con negocio, y si quien te contesta tiene facultades para abrir la cuenta a nombre de la empresa.' },
               { titulo:'Explicas y respondes objeciones', texto:'Le explicas para qué le sirve la cuenta a ese negocio en particular.' },
               { titulo:'Llenas la solicitud en el CRM', texto:'Datos de la empresa y del representante.' },
               { titulo:'Dices los documentos y dónde subirlos', texto:'Le ofreces quedarte en la línea mientras los sube. Si no puede ahora, lo impulsas a subirlos él mismo en los próximos dos días.' },
@@ -858,7 +858,7 @@ var CURSO = {
             { t:'tabla', encabezados:['Qué preguntas','Qué contesta','Quién está del otro lado'], filas:[
               ['«¿Me puedes compartir tu RFC?»','12 caracteres, por ejemplo LBM190208B27','Empresa (PM)'],
               ['','13 caracteres, por ejemplo REFX020726CI9','Persona con negocio (PFAE)'],
-              ['«¿Tu negocio tiene acta constitutiva firmada ante notario?»','Sí','Empresa (PM)'],
+              ['«¿Tu negocio tiene acta constitutiva?»','Sí','Empresa (PM)'],
               ['','No / «¿y eso qué es?»','PFAE'],
               ['«¿Tus facturas salen a tu nombre o a nombre de la empresa?»','A nombre de la empresa','Empresa (PM)'],
               ['','A mi nombre','PFAE']
@@ -869,7 +869,7 @@ var CURSO = {
               'Las facturas siempre salen a nombre de quien está registrado en el SAT.'
             ] },
             { t:'aviso', tono:'info', texto:'La más confiable es el RFC: de todos modos lo vas a necesitar más adelante en la solicitud, y la respuesta no depende de cómo entienda el cliente las palabras «empresa» y «negocio».' },
-            { t:'parrafo', texto:'Si el cliente no sabe ni el RFC ni qué es el acta, mándalo a su Constancia de Situación Fiscal:' },
+            { t:'parrafo', texto:'Si el cliente no sabe ni el RFC ni qué es el acta, pídele que revise su Constancia de Situación Fiscal:' },
             { t:'guion', texto:'Lo puedes ver en tu Constancia de Situación Fiscal. La descargas en sat.gob.mx — Constancias → Constancia de Situación Fiscal — o en la app SAT Móvil. También te la puede dar tu contador' },
             { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-4-1-csf-ejemplo-en-blanco.png', alt:'Ejemplo de Constancia de Situación Fiscal con el bloque «Datos de Identificación del Contribuyente»', pie:'Ejemplo de CSF: la primera página, bloque «Datos de Identificación del Contribuyente»' },
             { t:'tabla', encabezados:['Qué ves en el primer bloque de la CSF','Quién está del otro lado'], filas:[
@@ -960,9 +960,9 @@ var CURSO = {
           ]
         },
         {
-          titulo: 'Quién tiene derecho a abrir la cuenta',
+          titulo: 'Quién tiene facultades para abrir la cuenta',
           bloques: [
-            { t:'parrafo', texto:'La cuenta se abre a nombre de la empresa, así que solo puede abrirla quien tiene el derecho de firmar por ella: el representante legal. Ese derecho no depende del puesto ni de la participación: está escrito en los documentos.' },
+            { t:'parrafo', texto:'La cuenta se abre a nombre de la empresa, así que solo puede abrirla quien tiene la facultad de firmar por ella: el representante legal. Esa facultad no depende del puesto ni de la participación: está escrito en los documentos.' },
             { t:'tabla', encabezados:['Quién','¿Puede abrir la cuenta?'], filas:[
               ['El administrador único','Casi siempre sí: sus facultades quedan en el acta constitutiva. En una S.A.S. su nombre aparece directo en la forma M47 del Registro Público de Comercio'],
               ['Un director, uno de los socios, un accionista','Solo si tiene facultades otorgadas, en el acta o en un poder aparte. Tener una parte de la empresa y firmar por ella son cosas distintas'],
@@ -972,9 +972,9 @@ var CURSO = {
               { titulo:'Acta constitutiva', texto:'El documento con el que se crea la empresa ante notario. Ahí dice quién la administra y con qué facultades.' },
               { titulo:'Poder notarial', texto:'Un poder otorgado ante notario cuando las facultades se dan después o a otra persona. Muchas veces viene como acta de asamblea.' }
             ] },
-            { t:'parrafo', texto:'En los dos, el banco necesita ver el derecho de abrir cuentas bancarias: en el texto aparece como «abrir cuentas bancarias» o «poder de administración».' },
+            { t:'parrafo', texto:'En los dos, el banco necesita ver la facultad de abrir cuentas bancarias: en el texto aparece como «abrir cuentas bancarias» o «poder de administración».' },
             { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-7-1-rpc-sas-administrador.jpg', alt:'Forma M47 del Registro Público de Comercio (constitución de una S.A.S.) con el administrador señalado', pie:'En una S.A.S. el administrador aparece directo en la forma de registro (RPC, forma M47)' },
-            { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-7-2-poder-general-derecho-abrir-cuentas.jpg', alt:'Poder general ante notario con la cláusula que da el derecho de abrir cuentas bancarias', pie:'Poder notarial: aquí viene el derecho de abrir cuentas (cláusula TERCERA)' },
+            { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-7-2-poder-general-derecho-abrir-cuentas.jpg', alt:'Poder general ante notario con la cláusula que da la facultad de abrir cuentas bancarias', pie:'Poder notarial: aquí viene la facultad de abrir cuentas (cláusula TERCERA)' },
             { t:'guion', texto:'Eso viene en los documentos de la empresa. Revisa en el acta constitutiva quién está nombrado como administrador o representante y si tiene facultades para abrir cuentas bancarias — busca "abrir cuentas bancarias" o "poder de administración"' }
           ],
           reto: {
@@ -982,7 +982,7 @@ var CURSO = {
             texto:'El cliente: «Somos tres socios. Supongo que sí puedo abrir la cuenta, soy socio». ¿Qué le dices?',
             opciones:[
               {id:'a', texto:'Que un socio seguro puede'},
-              {id:'b', texto:'Que el derecho de abrir cuentas está en el acta constitutiva o en un poder notarial, y le pido revisar cuál de los socios está nombrado representante con esas facultades'},
+              {id:'b', texto:'Que la facultad de abrir cuentas está en el acta constitutiva o en un poder notarial, y le pido revisar cuál de los socios está nombrado representante con esas facultades'},
               {id:'c', texto:'Que la cuenta solo la puede abrir el director'}
             ],
             correcta:'b',
@@ -995,7 +995,7 @@ var CURSO = {
             { t:'parrafo', texto:'No toda llamada termina en una solicitud. Situaciones en las que no inicias o no continúas:' },
             { t:'tabla', encabezados:['Situación','Cómo lo sabes'], filas:[
               ['La persona no tiene un negocio registrado','A la pregunta directa y a las de confirmación contesta «no»; trabaja como empleado o de manera informal.'],
-              ['Quien contesta no tiene facultades para abrir la cuenta','Ver la pantalla «Quién tiene derecho a abrir la cuenta»'],
+              ['Quien contesta no tiene facultades para abrir la cuenta','Ver la pantalla «Quién tiene facultades para abrir la cuenta»'],
               ['La empresa es A.C. o está en un régimen no compatible','El cliente mismo menciona la forma o el régimen; lo revisas en la lista de este curso (pantalla «El régimen fiscal»)'],
               ['El representante no tiene ni INE ni permiso de residencia','Se detecta en la solicitud; sin uno de esos documentos no se abre la cuenta']
             ] },
@@ -1027,7 +1027,7 @@ var CURSO = {
           titulo: 'Lo esencial del módulo',
           bloques: [
             { t:'lista', items:[
-              'Primero la pregunta directa: cómo está registrado en el SAT. Si no está seguro, cualquiera de las tres de confirmación. Si no lo sabe, lo mandas a la CSF, primer bloque.',
+              'Primero la pregunta directa: cómo está registrado en el SAT. Si no está seguro, cualquiera de las tres de confirmación. Si no lo sabe, le pides que revise su CSF, primer bloque.',
               '«Mi negocio», RESICO, el contador, las ventas no son señales. La forma de la empresa, los socios y el representante legal son motivo para preguntar, no para elegir.',
               'Régimen fiscal: 601 es empresa; RESICO no se sabe. Un régimen raro: revísalo en la lista de este curso (pantalla «El régimen fiscal») antes de la solicitud.',
               'La cuenta solo la puede abrir el representante legal con facultades para abrir cuentas bancarias.',
@@ -1072,7 +1072,7 @@ var CURSO = {
               {id:'b', texto:'Sí, si pone los datos del director', correcta:false},
               {id:'c', texto:'No: la cuenta la abre solo el representante con facultades por acta o por poder', correcta:true}
             ],
-            explicacion:'Tener los documentos no da el derecho de firmar por la empresa.' },
+            explicacion:'Tener los documentos no da la facultad de firmar por la empresa.' },
           { id:'m2-q5', tema:'clientes', tipo:'unica',
             texto:'El cliente: «Somos un despacho jurídico pequeño, S.C., tres socios, viajamos mucho a juzgados». ¿Qué le ofreces primero?',
             opciones:[
@@ -1176,7 +1176,7 @@ var CURSO = {
             opciones:[
               {id:'a', texto:'Transferencias SPEI todos los días'},
               {id:'b', texto:'Tarjetas corporativas para los empleados, cada una con su límite'},
-              {id:'c', texto:'El plan Empieza por 199 y gratis con saldo de 30,000'}
+              {id:'c', texto:'El plan Empieza por 199, y sin mensualidad si el saldo al cierre de cada día es de 30,000 o más'}
             ],
             correcta:'b',
             explicacion:'Su dolor es el control del gasto del equipo, no el costo ni la velocidad.'
@@ -1343,7 +1343,7 @@ var CURSO = {
             { t:'parrafo', texto:'La regla de siempre: escucha, responde y haz una pregunta para avanzar. No prometas aprobación ni plazos.' },
             { t:'tabla', encabezados:['El cliente dice','Qué respondes','Pregunta para avanzar'], filas:[
               ['«Ya tengo cuenta en otro banco»','«No necesitas decidir hoy si vas a cambiar toda tu operación. Puedes probar Plata Negocios para transferencias, pagos, tarjetas y usuarios, y comparar». No mencionas el banco del cliente ni comparas sus tarifas','«¿Qué te gustaría mejorar de tu cuenta actual: costos, control de gastos, transferencias o facturación?»'],
-              ['«¿Cuál plan me conviene?»','Empieza 199 y sin costo con 30,000 de saldo; Impulsa 599 con 50 transferencias, 50 CFDI, 4 usuarios; Expande 1,999 con mil transferencias y gerente personal. En cualquier plan, 2 meses sin mensualidad','«¿Cuántas transferencias, tarjetas, usuarios y CFDI necesitas al mes?»'],
+              ['«¿Cuál plan me conviene?»','Empieza 199, sin mensualidad si el saldo al cierre de cada día es de 30,000 o más; Impulsa 599 con 50 transferencias, 50 CFDI, 4 usuarios; Expande 1,999 con mil transferencias y gerente personal. En cualquier plan, 2 meses sin mensualidad','«¿Cuántas transferencias, tarjetas, usuarios y CFDI necesitas al mes?»'],
               ['«¿Y si después quiero cambiar de plan?»','«Puedes subir de plan en cualquier momento desde la app: el cambio es inmediato y tienes dos meses sin costo. Para bajar, lo pides a soporte»','«¿Con qué plan te gustaría empezar?»'],
               ['«¿Cuánto tarda? ¿Me garantizan que la abren?»','«Normalmente hasta tres días después de que subas todos los documentos. Es un estimado, no una garantía: la apertura está sujeta a la validación de Banco Plata»','«¿Te parece si repasamos los documentos antes de enviarlos?»'],
               ['«¿Es seguro un banco sin sucursales?»','«Banco Plata es un banco con licencia, Institución de Banca Múltiple, y nos regula la CNBV igual que a cualquier otro banco en México. Un embajador va contigo a entregarte la tarjeta, y soporte responde por chat 24/7»','«¿Tu duda principal es la seguridad, el acceso o la atención ante un problema?»'],
@@ -1603,7 +1603,7 @@ var CURSO = {
               ['Error frecuente','Una carta simple de la empresa en lugar del poder notarial; un poder a nombre de otra persona']
             ] },
             { t:'guion', texto:'El poder solo hace falta si el acta no te da la facultad de abrir cuentas. Si sí, omites el paso o subes ahí la misma acta' },
-            { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-7-2-poder-general-derecho-abrir-cuentas.jpg', alt:'Poder general ante notario con las cláusulas SEGUNDA y TERCERA anotadas: el derecho de abrir cuentas', pie:'Poder notarial: aquí viene el derecho de abrir cuentas (cláusulas SEGUNDA y TERCERA)' },
+            { t:'imagen', src:'llamadas-persona-moral/img/d1-m2-7-2-poder-general-derecho-abrir-cuentas.jpg', alt:'Poder general ante notario con las cláusulas SEGUNDA y TERCERA anotadas: la facultad de abrir cuentas', pie:'Poder notarial: aquí viene la facultad de abrir cuentas (cláusulas SEGUNDA y TERCERA)' },
             { t:'imagen', src:'llamadas-persona-moral/img/d1-m4-7-2-poder-notarial-largo-facultad.jpg', alt:'Poder notarial largo de varias páginas con la facultad «abrir y cancelar cuentas bancarias» señalada en la página 5', pie:'Poder notarial largo: dónde está la facultad («Poder para abrir y cancelar cuentas bancarias», página 5)' },
           ]
         },
